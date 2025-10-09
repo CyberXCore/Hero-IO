@@ -1,10 +1,10 @@
 # 🦸‍♂️ Assignment 008 — Hero IO
 
-### 📅 Deadline For 60 marks: 09 October , 2025 (11:59 pm ⏱️)
+### 📅 Deadline For 60 marks: 10 October , 2025 (11:59 pm ⏱️)
 
-### 📅 Deadline For 50 marks : 10 October , 2025 (11:59 pm⏱️)
+### 📅 Deadline For 50 marks : 11 October , 2025 (5:59 pm⏱️)
 
-### 📅 Deadline For 30 marks: Any time after 10 October , 2025.
+### 📅 Deadline For 30 marks: Any time after 11 October , 2025 (5:59 pm⏱️)
 
 ---
 ## Private Repo-Link : please create your own public repository for this assignment.
@@ -72,7 +72,6 @@
 #### States Section
 
 - Must contain three state cards as shown in Figma.
-- Each state should have a title and a unique background color or style.
 
 #### Top Apps Section
 
@@ -174,8 +173,8 @@
 
 - Implement a dropdown for sorting apps by download count.
 - The dropdown must include:
-  - **High-Low:** Sort apps in ascending order by downloads.
-  - **Low-High:** Sort apps in descending order by downloads.
+  - **High-Low:** Sort apps in descending order by downloads.
+  - **Low-High:** Sort apps in ascending order by downloads.
 
 ---
 
