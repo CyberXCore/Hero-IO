@@ -20,4 +20,4 @@ seamless performance, every pixel and interaction is crafted with purpose.
 
 ## 🔗 Live Links
 
-[Project](https://strong-boba-261cf2.netlify.app/)
+[Project](https://experience-innovation-hero-io.netlify.app/)
