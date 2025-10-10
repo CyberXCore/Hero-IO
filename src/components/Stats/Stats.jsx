@@ -1,11 +1,11 @@
 import { Search } from "lucide-react";
-import useAppsData from "../../../Hooks/useAppsData";
-import AppCard from "../../AppCard/AppCard";
-import Container from "../../Container/Container";
+import useAppsData from "../../Hooks/useAppsData";
+import AppCard from "../AppCard/AppCard";
+import Container from "../Container/Container";
 import { useEffect, useState } from "react";
 import { Link } from "react-router";
-import AppNotFound from "../../AppNotFound/AppNotFound";
-import Spinner from "../../Spinner/Spinner";
+import AppNotFound from "../AppNotFound/AppNotFound";
+import Spinner from "../Spinner/Spinner";
 
 const AllApps = () => {
   const [searchValue, setSearchValue] = useState("");

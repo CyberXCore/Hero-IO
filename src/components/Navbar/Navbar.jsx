@@ -16,6 +16,7 @@ const Navbar = () => {
       </NavLink>
     </li>
   ));
+
   return (
     <nav className="bg-white border-b border-[#E9E9E9]">
       <Container>
@@ -41,7 +42,7 @@ const Navbar = () => {
               className="flex items-center justify-center gap-0.5 sm:gap-1.5"
             >
               <img src={logo} alt="Logo" className="size-7 sm:size-10" />
-              <span className="text-[#632EE3] text-base sm:text-lg font-bold">
+              <span className="bg-gradient-to-tr from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent text-base sm:text-lg font-bold">
                 HERO.IO
               </span>
             </Link>
@@ -50,7 +51,7 @@ const Navbar = () => {
             <ul className="menu menu-horizontal px-1">{navLinks}</ul>
           </div>
           <div className="navbar-end">
-            <Link to="https://github.com/CyberXCore/" className="nav-btn">
+            <Link to="https://github.com/programmerrakibul" className="nav-btn">
               <Github
                 fill="#632EE3"
                 size={20}
