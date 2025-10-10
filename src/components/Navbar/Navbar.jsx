@@ -51,7 +51,7 @@ const Navbar = () => {
             <ul className="menu menu-horizontal px-1">{navLinks}</ul>
           </div>
           <div className="navbar-end">
-            <Link to="https://github.com/programmerrakibul" className="nav-btn">
+            <Link to="https://github.com/CyberXCore/" className="nav-btn">
               <Github
                 fill="#632EE3"
                 size={20}
