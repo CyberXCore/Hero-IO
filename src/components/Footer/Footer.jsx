@@ -112,7 +112,7 @@ const Footer = () => {
                 </li>
                 <li className="flex align-items">
                   <a
-                    href="https://www.facebook.com/Riyazul.Islam.Rafssan/"
+                    href="https://www.facebook.com/Riyazul.Islam.Rafsan/"
                     className="flex items-center gap-2 hover:text-gray-300 ml-2"
                   >
                     <span>
